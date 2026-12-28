@@ -505,3 +505,44 @@ html.lenis,html.lenis body{height:auto}
 
 /* Keep the full head visible in the follow-up photograph. */
 .h-journey-row:last-child .h-journey-photo img {object-position:50% 0%}
+
+/* Dedicated Level 1 ICU section */
+.h-icu-split {align-items:center}
+.h-icu-photo {border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+.h-icu-photo img {display:block;width:100%;aspect-ratio:16 / 10;object-fit:cover}
+.h-icu-highlights {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem;margin:1.5rem 0}
+.h-icu-metric {background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1rem}
+.h-icu-metric strong {display:block;font-size:clamp(1.25rem,2vw,1.6rem);color:var(--ink);letter-spacing:-.03em}
+.h-icu-metric span {display:block;margin-top:.25rem;font-size:.9rem;color:var(--muted);font-weight:600}
+.h-icu-actions {display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+@media(max-width:767px) {
+  .h-icu-highlights {grid-template-columns:1fr}
+}
+
+/* QR-based patient system demo */
+.h-qr-card {background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.3rem,2.6vw,2.2rem);display:grid;gap:1.25rem}
+.h-qr-tabs {display:flex;flex-wrap:wrap;gap:.55rem}
+.h-qr-tabs button {border:1px solid #d9d1cc;background:#fff;color:var(--ink);border-radius:2rem;padding:.5rem .95rem;font-weight:600;font-size:.92rem;transition:background .2s,color .2s,border-color .2s}
+.h-qr-tabs button[aria-pressed="true"] {background:var(--ink);color:#fff;border-color:var(--ink)}
+.h-qr-stage {display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.25rem;align-items:center;background:var(--warm);border:1px solid var(--line);border-radius:1rem;padding:1.2rem}
+.h-qr-code {width:128px;height:128px;background:#fff;border:1px solid var(--line);border-radius:.85rem;padding:.65rem;display:grid;place-items:center}
+.h-qr-code svg {width:100%;height:100%;color:var(--ink)}
+.h-qr-preview {display:grid;gap:.4rem}
+.h-qr-preview h3 {font-size:1.2rem}
+.h-qr-preview dl {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.35rem .85rem;margin:.5rem 0 0;font-size:.95rem}
+.h-qr-preview dt {color:var(--muted);font-weight:600}
+.h-qr-preview dd {font-weight:600;color:var(--ink)}
+.h-qr-steps {display:grid;gap:.75rem;margin:1.25rem 0}
+.h-qr-step {display:flex;gap:.85rem;align-items:flex-start}
+.h-qr-step span {flex:none;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700}
+@media(max-width:640px) {
+  .h-qr-stage {grid-template-columns:1fr;justify-items:start}
+}
+
+/* Single Akola location layout */
+.h-location-single {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.25rem,3vw,2.5rem);align-items:stretch}
+.h-location-map-card {background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,2.4vw,2rem);display:grid;gap:1rem;align-content:start}
+.h-location-map-card iframe {width:100%;height:260px;border:0;border-radius:1rem;background:var(--warm)}
+@media(max-width:860px) {
+  .h-location-single {grid-template-columns:1fr}
+}
