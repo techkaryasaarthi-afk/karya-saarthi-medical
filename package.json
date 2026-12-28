@@ -1,5 +1,5 @@
 {
-  "name": "dooms-hospital-template",
+  "name": "aadhar-hospital-demo",
   "private": true,
   "scripts": {
     "build": "esbuild src/clinic-motion.js --bundle --minify --format=iife --outfile=js/clinic-motion.bundle.js"
